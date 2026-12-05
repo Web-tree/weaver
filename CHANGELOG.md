@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/Web-tree/weaver/compare/v0.4.0...v0.4.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate wit-bindgen to 0.64.0 ([#144](https://github.com/Web-tree/weaver/issues/144)) ([a1f18ae](https://github.com/Web-tree/weaver/commit/a1f18ae9f4550f357b90492c65a36409e7693994))
+
 ## [0.4.0](https://github.com/Web-tree/weaver/compare/v0.3.0...v0.4.0) (2026-11-03)
 
 
