@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1](https://github.com/Web-tree/weaver/compare/v0.4.0...v0.4.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate walkdir to v3 ([#150](https://github.com/Web-tree/weaver/issues/150)) ([e9302ea](https://github.com/Web-tree/weaver/commit/e9302ea3c66a0057f4d4d0871ca1b6268028b07a))
+* **deps:** update rust crate wit-bindgen to 0.64.0 ([#144](https://github.com/Web-tree/weaver/issues/144)) ([a1f18ae](https://github.com/Web-tree/weaver/commit/a1f18ae9f4550f357b90492c65a36409e7693994))
+
 ## [0.4.0](https://github.com/Web-tree/weaver/compare/v0.3.0...v0.4.0) (2026-11-03)
 
 
