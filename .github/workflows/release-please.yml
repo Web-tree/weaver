@@ -46,6 +46,7 @@ jobs:
               if: steps.release.outputs.prs_created == 'true'
               with:
                   toolchain: stable
+                  build-warnings: allow
                   rustflags: ""
 
             - name: Sync Cargo.lock with the release version
