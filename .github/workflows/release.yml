@@ -122,11 +122,12 @@ jobs:
 
                   echo "Releasing wvr $version (tag $tag, prerelease=$prerelease, publish=$publish)"
 
-            - uses: actions-rust-lang/setup-rust-toolchain@v1
+            - uses: actions-rust-lang/setup-rust-toolchain@v2
               with:
                   toolchain: stable
-                  # The action defaults to `-D warnings`, which would fail the
+                  # The action denies warnings by default, which would fail the
                   # release on pre-existing lint noise.
+                  build-warnings: allow
                   rustflags: ""
 
             - name: Test
@@ -154,10 +155,11 @@ jobs:
               with:
                   ref: ${{ inputs.tag || github.ref }}
 
-            - uses: actions-rust-lang/setup-rust-toolchain@v1
+            - uses: actions-rust-lang/setup-rust-toolchain@v2
               with:
                   toolchain: stable
                   target: ${{ matrix.target }}
+                  build-warnings: allow
                   rustflags: ""
 
             - name: Build

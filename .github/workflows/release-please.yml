@@ -42,10 +42,11 @@ jobs:
               with:
                   ref: ${{ fromJSON(steps.release.outputs.pr).headBranchName }}
 
-            - uses: actions-rust-lang/setup-rust-toolchain@v1
+            - uses: actions-rust-lang/setup-rust-toolchain@v2
               if: steps.release.outputs.prs_created == 'true'
               with:
                   toolchain: stable
+                  build-warnings: allow
                   rustflags: ""
 
             - name: Sync Cargo.lock with the release version
