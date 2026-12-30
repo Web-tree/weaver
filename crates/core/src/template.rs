@@ -83,7 +83,7 @@ pub fn build_context(inputs: &HashMap<String, serde_yml::Value>) -> anyhow::Resu
     for (key, value) in inputs {
         let json = yaml_to_json(value)
             .map_err(|e| anyhow::anyhow!("input '{key}': cannot serialize for template: {e}"))?;
-        ctx.insert(key, &json);
+        ctx.insert(key.clone(), &json);
     }
     Ok(ctx)
 }
