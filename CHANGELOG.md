@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.5.0](https://github.com/Web-tree/weaver/compare/v0.4.0...v0.5.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** module templates now render with tera 2. json_encode, slugify, get_env, now, macros and list.0 indexing no longer work in them, and floats and lists print differently.
+
+### Bug Fixes
+
+* **deps:** update rust crate tera to v2 ([#56](https://github.com/Web-tree/weaver/issues/56)) ([4536769](https://github.com/Web-tree/weaver/commit/45367693eccde924fb33ab5ee84875d6c05c7f86))
+* **deps:** update rust crate walkdir to v3 ([#150](https://github.com/Web-tree/weaver/issues/150)) ([e9302ea](https://github.com/Web-tree/weaver/commit/e9302ea3c66a0057f4d4d0871ca1b6268028b07a))
+* **deps:** update rust crate wasmtime-wasi to v52 ([#161](https://github.com/Web-tree/weaver/issues/161)) ([c7277e5](https://github.com/Web-tree/weaver/commit/c7277e52bdad8ee8c52975b0a6ec159e1820bf4c))
+* **deps:** update rust crate wit-bindgen to 0.64.0 ([#144](https://github.com/Web-tree/weaver/issues/144)) ([a1f18ae](https://github.com/Web-tree/weaver/commit/a1f18ae9f4550f357b90492c65a36409e7693994))
+
 ## [0.4.0](https://github.com/Web-tree/weaver/compare/v0.3.0...v0.4.0) (2026-11-03)
 
 
