@@ -230,10 +230,41 @@ jobs:
                   ref: ${{ inputs.tag || github.ref }}
 
             - uses: actions/download-artifact@v8
+              # Takes seconds; it can hang after a failed request
+              # (actions/toolkit#2575).
+              timeout-minutes: 10
               with:
                   path: dist
                   pattern: wvr-*
                   merge-multiple: true
+
+            - name: Check that every platform arrived
+              # The download succeeds even when the service lists only some of
+              # the artifacts (actions/download-artifact#505). The expected
+              # names come from the build matrix above, so they follow it.
+              env:
+                  TAG: ${{ needs.gate.outputs.tag }}
+              run: |
+                  set -euo pipefail
+                  mkdir -p dist
+
+                  expected=$(
+                    yq '.jobs.build.strategy.matrix.include[] | "wvr-" + strenv(TAG) + "-" + .target + ".tar.gz"' \
+                      .github/workflows/release.yml | sort
+                  )
+                  if [ -z "$expected" ]; then
+                    echo "::error::could not read the build matrix from release.yml"
+                    exit 1
+                  fi
+                  actual=$(find dist -name '*.tar.gz' -printf '%P\n' | sort)
+
+                  missing=$(comm -23 <(echo "$expected") <(echo "$actual"))
+                  unexpected=$(comm -13 <(echo "$expected") <(echo "$actual"))
+                  if [ -n "$missing$unexpected" ]; then
+                    echo "::error::release archives do not match the build matrix; missing: ${missing//$'\n'/ }; unexpected: ${unexpected//$'\n'/ }"
+                    exit 1
+                  fi
+                  echo "$actual"
 
             - name: Collect checksums
               env:
