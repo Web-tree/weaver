@@ -362,7 +362,7 @@ version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fa961b519f0b462e3a3b4a34b64d119eeaca1d59af726fe450bbba07a9fc0a1"
 dependencies = [
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1424,7 +1424,7 @@ dependencies = [
  "jni-sys",
  "log",
  "simd_cesu8",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
  "walkdir 2.5.1",
  "windows-link 0.2.1",
 ]
@@ -1876,7 +1876,7 @@ dependencies = [
  "rustc-hash",
  "rustls",
  "socket2",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
  "tokio",
  "tracing",
  "web-time",
@@ -1899,7 +1899,7 @@ dependencies = [
  "rustls",
  "rustls-pki-types",
  "slab",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
  "tinyvec",
  "tracing",
  "web-time",
@@ -2002,7 +2002,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0"
 dependencies = [
  "libredox",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -2625,11 +2625,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.28"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4dc5c747d4823c24c0773989248e657999da4f3e6eba09d54d797c5f3f74dced"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.28",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -2645,9 +2645,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.28"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "285a655135c72c8fd80c76908cedb9aeff76faef0b3dc113efee16578a50aa0d"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3481,7 +3481,7 @@ dependencies = [
  "serde_yml",
  "tempfile",
  "tera",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -3510,7 +3510,7 @@ dependencies = [
  "tar",
  "tempfile",
  "tera",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -3580,7 +3580,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7e4a23bdca23f90a8668e326d20935071dec95275fbaf381ecc6d2a158ac3d76"
 dependencies = [
  "bitflags",
- "thiserror 2.0.28",
+ "thiserror 2.0.32",
  "tracing",
  "wasmtime",
  "wasmtime-environ",
